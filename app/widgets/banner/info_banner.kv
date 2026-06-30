@@ -1,0 +1,37 @@
+<InfoBanner>:
+
+    orientation: "horizontal"
+
+    size_hint_y: None
+    height: 150
+
+    padding: 20
+    spacing: 20
+
+    canvas.before:
+
+        Color:
+            rgba: 0.18, 0.55, 0.24, 1
+
+        RoundedRectangle:
+            pos: self.pos
+            size: self.size
+            radius: [20]
+
+
+   
+
+
+    BoxLayout:
+        orientation: "vertical"
+
+        Label:
+            text: "Registro de Inspección"
+            bold: True
+            font_size: "24sp"
+            color: 1,1,1,1
+
+        Label:
+            text: "Evalúa prácticas de inocuidad en kioscos universitarios"
+            font_size: "16sp"
+            color: .95,.95,.95,1

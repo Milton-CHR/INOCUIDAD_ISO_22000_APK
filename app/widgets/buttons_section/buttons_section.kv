@@ -1,0 +1,60 @@
+<ButtonsSection>
+
+    size_hint_y: None
+    height: 65
+
+    spacing: 15
+
+
+    Button:
+        text: "Limpiar"
+
+        on_release:
+            app.root.get_screen("home").clear_form()
+
+        background_normal: ""
+        background_down: ""
+
+        background_color: 0,0,0,0
+
+        color: .15,.15,.15,1
+
+        bold: True
+        font_size: "15sp"
+
+        canvas.before:
+
+            Color:
+                rgba: .82,.82,.82,1
+
+            RoundedRectangle:
+                pos: self.pos
+                size: self.size
+                radius: [18]
+
+
+    Button:
+        text: "Guardar Reporte"
+
+        on_release:
+            app.root.get_screen("home").save_report()
+
+        background_normal: ""
+        background_down: ""
+
+        background_color: 0,0,0,0
+
+        color: 1,1,1,1
+
+        bold: True
+        font_size: "15sp"
+
+        canvas.before:
+
+            Color:
+                rgba: 0.08,0.45,0.20,1
+
+            RoundedRectangle:
+                pos: self.pos
+                size: self.size
+                radius: [18]

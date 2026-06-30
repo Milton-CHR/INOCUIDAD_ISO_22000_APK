@@ -1,0 +1,45 @@
+<HomeScreen>
+
+    canvas.before:
+
+        Color:
+            rgba: .95, .96, .98, 1
+
+        Rectangle:
+            pos: self.pos
+            size: self.size
+
+
+    ScrollView:
+
+        do_scroll_x: False
+
+
+        BoxLayout:
+            orientation: "vertical"
+
+            spacing: 20
+            padding: 20
+
+            size_hint_y: None
+            height: self.minimum_height
+
+
+            CustomToolbar:
+
+            InfoBanner:
+
+            FormSection:
+                id: form_section
+
+
+            EvaluationSection:
+                id: evaluation_section
+
+
+            ObservationSection:
+                id: observation_section
+
+
+            ButtonsSection:
+                id: buttons_section

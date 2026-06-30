@@ -1,0 +1,238 @@
+<EvaluationSection>
+
+    orientation: "vertical"
+
+    size_hint_y: None
+    height: self.minimum_height
+
+
+    CustomCard:
+
+        Label:
+            text: "Evaluación de Prácticas"
+
+            bold: True
+            font_size: "22sp"
+
+            color: 0.18,0.55,0.24,1
+
+            size_hint_y: None
+            height: 40
+
+
+        SectionContainer:
+
+
+            # =========================
+            # HIGIENE
+            # =========================
+
+            BoxLayout:
+                size_hint_y: None
+                height: 85
+
+                spacing: 15
+
+
+              
+
+
+                BoxLayout:
+                    orientation: "vertical"
+
+                    size_hint_x: .55
+
+
+                    Label:
+                        text: "Higiene"
+
+                        bold: True
+                        font_size: "17sp"
+
+                        halign: "left"
+                        valign: "middle"
+
+                        text_size: self.size
+
+                        color: .1,.1,.1,1
+
+
+                    Label:
+                        text: "Condiciones de limpieza"
+
+                        font_size: "13sp"
+
+                        halign: "left"
+                        valign: "middle"
+
+                        text_size: self.size
+
+                        color: .4,.4,.4,1
+
+
+                BoxLayout:
+                    orientation: "horizontal"
+
+                    size_hint_x: .55
+
+                    spacing: 10
+
+
+                    StatusButton:
+                        id: higiene_ok
+
+                        text: "CUMPLE"
+
+                        group: "higiene"
+
+
+                    StatusButton:
+                        id: higiene_bad
+
+                        text: "NO CUMPLE"
+
+                        group: "higiene"
+
+
+
+            # =========================
+            # MANIPULACION
+            # =========================
+
+            BoxLayout:
+                size_hint_y: None
+                height: 85
+
+                spacing: 15
+
+
+               
+
+
+                BoxLayout:
+                    orientation: "vertical"
+
+                    size_hint_x: .55
+
+
+                    Label:
+                        text: "Manipulación"
+
+                        bold: True
+                        font_size: "17sp"
+
+                        halign: "left"
+                        valign: "middle"
+
+                        text_size: self.size
+
+                        color: .1,.1,.1,1
+
+
+                    Label:
+                        text: "Manipulación segura"
+
+                        font_size: "13sp"
+
+                        halign: "left"
+                        valign: "middle"
+
+                        text_size: self.size
+
+                        color: .4,.4,.4,1
+
+
+                BoxLayout:
+                    orientation: "horizontal"
+
+                    size_hint_x: .55
+
+                    spacing: 10
+
+
+                    StatusButton:
+                        id: manipulacion_ok
+
+                        text: "CUMPLE"
+
+                        group: "manipulacion"
+
+
+                    StatusButton:
+                        id: manipulacion_bad
+
+                        text: "NO CUMPLE"
+
+                        group: "manipulacion"
+
+
+
+            # =========================
+            # CONSERVACION
+            # =========================
+
+            BoxLayout:
+                size_hint_y: None
+                height: 85
+
+                spacing: 15
+
+
+              
+
+
+                BoxLayout:
+                    orientation: "vertical"
+
+                    size_hint_x: .55
+
+
+                    Label:
+                        text: "Conservación"
+
+                        bold: True
+                        font_size: "17sp"
+
+                        halign: "left"
+                        valign: "middle"
+
+                        text_size: self.size
+
+                        color: .1,.1,.1,1
+
+
+                    Label:
+                        text: "Estado de conservación"
+
+                        font_size: "13sp"
+
+                        halign: "left"
+                        valign: "middle"
+
+                        text_size: self.size
+
+                        color: .4,.4,.4,1
+
+
+                BoxLayout:
+                    orientation: "horizontal"
+
+                    size_hint_x: .55
+
+                    spacing: 10
+
+
+                    StatusButton:
+                        id: conservacion_ok
+
+                        text: "CUMPLE"
+
+                        group: "conservacion"
+
+
+                    StatusButton:
+                        id: conservacion_bad
+
+                        text: "NO CUMPLE"
+
+                        group: "conservacion"

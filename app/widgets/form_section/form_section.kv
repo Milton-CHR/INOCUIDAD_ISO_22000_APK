@@ -1,0 +1,122 @@
+<FormSection>
+
+    orientation: "vertical"
+
+    size_hint_y: None
+    height: self.minimum_height
+
+
+    CustomCard:
+
+        Label:
+            text: "Datos del Reporte"
+            bold: True
+            font_size: "22sp"
+            color: 0.1,0.2,0.5,1
+
+            size_hint_y: None
+            height: 40
+
+
+        SectionContainer:
+
+
+            # FECHA
+
+            BoxLayout:
+                size_hint_y: None
+                height: 60
+                spacing: 15
+
+               
+
+
+                Label:
+                    text: "Fecha"
+                    bold: True
+                    color: .2,.2,.2,1
+                    size_hint_x: .28
+
+
+                CustomInput:
+                    id: fecha_input
+
+                    hint_text: "Seleccionar"
+
+
+            # FACULTAD
+
+            BoxLayout:
+                size_hint_y: None
+                height: 60
+                spacing: 15
+
+            
+
+                Label:
+                    text: "Facultad"
+                    bold: True
+                    color: .2,.2,.2,1
+                    size_hint_x: .28
+
+
+                CustomSpinner:
+                    id: facultad_spinner
+
+                    text: "Seleccionar"
+
+                    values:
+                        [
+                        "FICCT",
+                        "FCET",
+                        "FP"
+                        ]
+
+                    on_text:
+                        root.update_modules(self.text)
+
+
+            # MODULO
+
+            BoxLayout:
+                size_hint_y: None
+                height: 60
+                spacing: 15
+
+               
+
+                Label:
+                    text: "Módulo"
+                    bold: True
+                    color: .2,.2,.2,1
+                    size_hint_x: .28
+
+
+                CustomSpinner:
+                    id: modulo_spinner
+
+                    text: "Seleccionar"
+
+                    on_text:
+                        root.update_kioscos(self.text)
+
+
+            # KIOSCO
+
+            BoxLayout:
+                size_hint_y: None
+                height: 60
+                spacing: 15
+
+              
+                Label:
+                    text: "Kiosco"
+                    bold: True
+                    color: .2,.2,.2,1
+                    size_hint_x: .28
+
+
+                CustomSpinner:
+                    id: kiosco_spinner
+
+                    text: "Seleccionar"

@@ -1,0 +1,18 @@
+<SectionContainer>
+
+    orientation: "vertical"
+
+    padding: 15
+    spacing: 15
+
+    size_hint_y: None
+    height: self.minimum_height
+
+    canvas.before:
+
+        Color:
+            rgba: 0.74, 0.91, 0.78, 1
+        RoundedRectangle:
+            pos: self.pos
+            size: self.size
+            radius: [18]

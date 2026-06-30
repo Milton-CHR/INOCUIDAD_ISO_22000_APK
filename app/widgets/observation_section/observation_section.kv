@@ -1,0 +1,26 @@
+<ObservationSection>
+
+    orientation: "vertical"
+    size_hint_y: None
+    height: self.minimum_height
+
+    CustomCard:
+
+        Label:
+            text: "Observaciones"
+            bold: True
+            font_size: "22sp"
+            color: 0.18,0.55,0.24,1
+
+            size_hint_y: None
+            height: 40
+
+
+        TextInput:
+            id: observacion_input
+
+            hint_text: "Escribe observaciones..."
+            multiline: True
+
+            size_hint_y: None
+            height: 100

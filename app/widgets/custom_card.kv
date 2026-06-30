@@ -1,0 +1,19 @@
+<CustomCard>:
+
+    orientation: "vertical"
+
+    padding: 20
+    spacing: 15
+
+    size_hint_y: None
+    height: self.minimum_height
+
+    canvas.before:
+
+        Color:
+            rgba: 1,1,1,1
+
+        RoundedRectangle:
+            pos: self.pos
+            size: self.size
+            radius: [20]

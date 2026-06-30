@@ -1,0 +1,35 @@
+<CustomToolbar>:
+
+    orientation: "horizontal"
+
+    size_hint_y: None
+    height: 90
+
+    padding: 15
+    spacing: 15
+
+    canvas.before:
+
+        Color:
+            rgba: 0.08, 0.14, 0.45, 1
+
+        Rectangle:
+            pos: self.pos
+            size: self.size
+
+
+    
+
+    BoxLayout:
+        orientation: "vertical"
+
+        Label:
+            text: "Sistema de Inocuidad"
+            bold: True
+            font_size: "22sp"
+            color: 1,1,1,1
+
+        Label:
+            text: "Registro de Prácticas"
+            font_size: "14sp"
+            color: .9,.9,.9,1

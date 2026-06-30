@@ -1,0 +1,29 @@
+# Entorno virtual
+venv/
+
+# Buildozer
+app/.buildozer/
+app/bin/
+app/build/
+
+# Base de datos
+*.db
+*.sqlite3
+
+# APK
+*.apk
+*.aab
+
+# Caché Python
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
